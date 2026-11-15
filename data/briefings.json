@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-11-16",
+    "displayDate": "2026년 11월 16일 · 월요일 · 주간 브리핑",
+    "headline": "<strong>피지컬 AI는 인프라 현장으로, 건설 AI는 연결된 프로젝트 업무로 확대됐다</strong>",
+    "executiveSummary": [
+      "최근 7일의 검증된 원문 5건을 선별했다. Gritt와 MasTec은 태양광 현장에 로봇 시스템을 확대하기로 했고, Trimble은 장비제어 신형 하드웨어와 현장·설계·원가 데이터를 연결하는 AI 기능을 발표했다.",
+      "우미건설은 현장 정보 통합과 AI 업무 개선 사례를 공개했다. 발표된 시간 절감과 장비 성능은 각 회사의 자체 측정 또는 시험 결과이므로 다른 현장에 적용하기 전 검증해야 한다.",
+      "Ageiro의 프로젝트 정보 상시 감시는 문서 개정과 RFI·입찰 정보의 변화를 담당자의 검토로 연결한다. 이번 주의 공통 과제는 로봇 작업의 실측 성과와 AI 판단의 원문 근거·승인 이력을 함께 남기는 것이다."
+    ],
+    "signals": [
+      {
+        "label": "WEEKLY FOCUS",
+        "value": "Gritt·MasTec, 태양광 시공에 피지컬 AI 로봇 확대",
+        "focus": true
+      },
+      {
+        "label": "CONNECTED AI",
+        "value": "Trimble Connect, 설계·현장·원가 데이터와 AI 연결"
+      },
+      {
+        "label": "DOMESTIC AX",
+        "value": "우미건설, 현장 공사관리 정보 통합 성과 공개"
+      },
+      {
+        "label": "TIME WINDOW",
+        "value": "2026-11-09~2026-11-16 KST"
+      }
+    ],
+    "news": [
+      {
+        "id": "20261116-smartconstruction-gritt-mastec-physical-ai",
+        "title": "Gritt·MasTec, 태양광 인프라 현장에 피지컬 AI 로봇 확대",
+        "category": "Smart Construction",
+        "importance": 5,
+        "featured": true,
+        "summary": "Gritt와 MasTec은 11월 10일 MasTec Renewables의 태양광 프로젝트에서 AI 기반 로봇 시스템 적용을 확대하는 파트너십을 발표했다. 일반 건설장비에 부착하는 로봇 장치로 자재 집기·배치·조립·운반 작업을 지원한다. MasTec은 실제 현장에서 시스템을 평가했으며, 양사는 여러 주의 태양광 프로젝트로 작업을 넓힐 계획이다.",
+        "insight": "건설 로봇이 실제 시공사의 현장 평가와 다현장 적용 계획으로 이동했다. 확대 계획은 검증된 생산성 성과와 구분해야 한다.",
+        "whyItMatters": "반복적인 설치와 자재 취급은 작업자 부담과 공정 지연에 영향을 준다. 로봇을 기존 장비와 작업반에 결합할 수 있는지가 확산의 관건이다.",
+        "recommendedAction": "반복 설치 공종에서 작업량, 작업자 개입시간, 안전사건, 재작업률을 수작업 기준선과 비교한다.",
+        "source": "Gritt·MasTec",
+        "sourceType": "공식 발표",
+        "published": "2026-11-10",
+        "region": "해외·미국",
+        "url": "https://www.gritt.ai/news/gritt-and-mastec-partner-to-bring-physical-ai-to-renewable-energy-construction-sites",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "20261116-ai-trimble-connect-agent-studio",
+        "title": "Trimble Connect, 현장·설계·원가를 잇는 AI 에이전트 기능 확대",
+        "category": "건설AI",
+        "importance": 5,
+        "featured": false,
+        "summary": "Trimble은 11월 9일 Trimble Connect의 AI 기능을 발표했다. Trimble Assist는 프로젝트 정보에 접근하는 대화형 창구를 제공하고, Agent Studio는 조직의 표준 절차를 맞춤형 에이전트에 반영하도록 한다. 구조 모델 자동 생성, 포인트클라우드 분류, 음성 기반 검측, 구매·송장 대조 등 현재 제공 기능과 개발 중 기능을 구분해 공개했다.",
+        "insight": "AI가 모델·현장 계측·공정·상업 데이터가 연결된 업무 흐름 안으로 들어오고 있다. 기능마다 제공 상태가 달라 도입 범위를 확인해야 한다.",
+        "whyItMatters": "설계와 현장 기록이 분리돼 있으면 AI 판단의 근거를 추적하기 어렵다. 통합 데이터 계층과 권한 관리가 활용의 기반이 된다.",
+        "recommendedAction": "현재 제공 중인 기능 하나를 택해 원문 연결, 권한, 결과 검토, 오류 수정 및 승인 기록을 파일럿에서 점검한다.",
+        "source": "Trimble",
+        "sourceType": "공식 발표",
+        "published": "2026-11-09",
+        "region": "해외·미국",
+        "url": "https://news.trimble.com/2026-11-09-Trimble-Launches-New-Trimble-Connect-Platform-AI-Capabilities-Aimed-at-De-Risking-Construction",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "20261116-ax-woomi-smart-works-ai",
+        "title": "우미건설, AI로 아파트 현장 공사관리 업무 자동화 사례 공개",
+        "category": "건설AX",
+        "importance": 4,
+        "featured": false,
+        "summary": "우미건설은 11월 10일 발표에서 현장별로 흩어진 정보를 통합하는 '스마트 워크'와 AI 업무 개선 과제 16건을 소개했다. 회사 자체 측정에 따르면 작업일보 작성은 2시간에서 30분, 옵션·마감재 집계는 7일에서 약 10분으로 줄었다. 안전점검표와 작업 전 안전회의 일지는 AI가 초안을 만들고 담당자가 확인한다.",
+        "insight": "현장 정보 표준화와 업무 흐름 변경을 먼저 진행한 뒤 AI를 반복 업무에 적용했다. 시간 절감은 자체 발표 수치로 다른 현장에 일반화할 수 없다.",
+        "whyItMatters": "개인별 엑셀과 수기 취합을 줄이면 현장 데이터의 최신성과 재사용성을 높일 수 있다. 사람의 확인 절차는 안전 문서의 책임을 분명히 한다.",
+        "recommendedAction": "유사 현장 두 곳에서 작업일보·옵션 집계의 실제 소요시간, 수정 건수, 데이터 누락률을 도입 전후로 측정한다.",
+        "source": "뉴시스",
+        "sourceType": "언론 보도",
+        "published": "2026-11-11",
+        "region": "국내",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261110_0003862646",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "20261116-dx-ageiro-ark-watcher",
+        "title": "Ageiro, 여러 건설 정보시스템의 변경을 감시하는 ARK Watcher 출시",
+        "category": "건설DX",
+        "importance": 4,
+        "featured": false,
+        "summary": "Ageiro는 11월 10일 Autodesk Forma, Oracle Aconex, Procore 등 프로젝트 정보시스템의 변경을 상시 확인하는 ARK Watcher를 출시했다. 사양서 개정, 견적 불일치, 입찰·하도급 가격 차이, RFI·승인 문서, ISO 19650 및 BIM 규칙 위반 가능성을 설정한 조건에 따라 검토하고 근거 자료와 제안 조치를 담당자에게 보낸다.",
+        "insight": "공통 데이터 환경의 다음 단계는 여러 시스템의 변경을 감지해 담당자 검토로 연결하는 데 있다. 실제 탐지 정확도와 고객 성과는 공개 자료로 확인되지 않았다.",
+        "whyItMatters": "변경된 시방서를 놓친 채 승인·발주가 진행되면 재작업과 분쟁 위험이 커진다. 알림은 원문과 담당자 판단 이력에 연결돼야 한다.",
+        "recommendedAction": "한 프로젝트의 시방서·RFI 변경을 대상으로 알림 정확도, 중복 경보, 원문 추적성, 담당자 처리시간을 시험한다.",
+        "source": "AEC Magazine",
+        "sourceType": "언론 보도",
+        "published": "2026-11-10",
+        "region": "해외·영국",
+        "url": "https://aecmag.com/project-management/ageiro-launches-ark-watcher",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-16"
+      },
+      {
+        "id": "20261116-smart-trimble-mp1087-earthworks",
+        "title": "Trimble, 장비제어용 MP1087 통합 위치결정 하드웨어 발표",
+        "category": "스마트건설",
+        "importance": 4,
+        "featured": false,
+        "summary": "Trimble은 11월 9일 Earthworks 머신컨트롤용 MP1087 위치결정 장치를 발표했다. 여러 위치결정·통신 부품을 한 장치로 통합하고 GNSS와 Wi-Fi·셀룰러·UHF 통신을 지원한다. 회사는 어려운 환경의 시험에서 가동시간 최대 15% 개선을 제시했으며, 2026년 4분기 말부터 공급할 예정이라고 밝혔다.",
+        "insight": "장비 자동화 도입의 장벽인 설치 복잡성과 통신·위치 신뢰성을 줄이는 방향이다. 가동시간 수치는 회사 시험 결과로 현장 성능을 보증하지 않는다.",
+        "whyItMatters": "도심 협곡·수목 아래처럼 위성 신호가 불안정한 구간에서는 장비제어 중단이 생산성과 품질에 영향을 준다.",
+        "recommendedAction": "기존 장비와 MP1087 적용 장비의 설치시간, 신호 중단, 가동률, 측위 오차를 같은 토공 구간에서 비교한다.",
+        "source": "Trimble",
+        "sourceType": "공식 발표",
+        "published": "2026-11-09",
+        "region": "해외·미국",
+        "url": "https://news.trimble.com/2026-11-09-Trimble-Introduces-Next-Generation-Trimble-Earthworks-Machine-Control-Hardware-for-Simplified-Installation,-Improved-Performance-and-Reliability",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-16"
+      }
+    ],
+    "emptyCategories": {},
+    "implications": [
+      {
+        "title": "로봇 확대 여부는 현장 단위 생산성으로 결정한다",
+        "body": "작업반·기존 장비와 결합한 로봇이 반복 공종에서 얼마나 안정적으로 일하는지 실측한다. 시연 성과와 다현장 성과를 분리해 관리한다."
+      },
+      {
+        "title": "AI에는 프로젝트 데이터와 승인 이력을 함께 연결한다",
+        "body": "모델·현장·원가·문서가 이어져야 AI가 변경의 영향을 설명할 수 있다. 원문 출처, 접근 권한, 담당자 확인을 파일럿의 필수 항목으로 둔다."
+      },
+      {
+        "title": "도입 성과는 같은 기준선으로 재검증한다",
+        "body": "업체가 제시한 시간 절감과 장비 가동률은 현장 조건에 따라 달라진다. 적용 전후 동일 업무의 소요시간, 오류, 재작업, 중단시간을 기록한다."
+      }
+    ],
+    "closing": "<span>이번 주의 판단:</span> 연결된 데이터를 바탕으로 AI와 로봇을 실제 공정에 투입하되, 최종 판단과 성과 평가는 현장 기록으로 검증한다."
+  },
+  {
     "date": "2026-11-09",
     "displayDate": "2026년 11월 9일 · 월요일 · 주간 브리핑 (11월 10일 보완 게시)",
     "headline": "<strong>현장 품질 데이터는 전 과정으로 연결되고, AI는 BIM·원가 기록에 직접 작용하기 시작했다</strong>",
