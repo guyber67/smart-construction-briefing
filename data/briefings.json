@@ -1,5 +1,144 @@
 [
   {
+    "date": "2026-11-23",
+    "displayDate": "2026년 11월 23일 · 월요일 · 주간 브리핑",
+    "headline": "<strong>건설 AI는 도면·계약의 실행 기록으로 들어오고, 현장 데이터는 공정·품질·운영을 잇는다</strong>",
+    "executiveSummary": [
+      "11월 16일~23일 공개된 원문 5건을 확인했다. Terabase는 드론 영상·장비 위치·시공 품질·발전량을 하나의 태양광 시공 시스템에 연결했고, Bentley는 최신 MicroStation 사용자가 AI 에이전트로 CAD 모델을 조회·수정할 수 있는 기술 미리보기를 열었다.",
+      "Linarc는 도면·시방서·계약서의 정보를 승인 가능한 프로젝트 기록으로 옮기는 AI 기능을 출시했다. 국내에서는 울산항만공사가 일부 유지보수 현장에 이동식 AI 카메라와 위험성평가 시스템을 도입했고, 하우드와 플랜바이는 건축법규 검색·도면 검토 도구를 시범 검증했다.",
+      "현장에 적용된 기능과 기술 미리보기·시범 검증을 구분해야 한다. AI가 제안하거나 만든 모델·검토 결과에는 원문 근거, 변경 이력, 사람의 승인과 현장 성과 측정을 함께 남기는 것이 이번 주의 경영 과제다."
+    ],
+    "signals": [
+      {
+        "label": "WEEKLY FOCUS",
+        "value": "Terabase, 태양광 시공·장비·품질 데이터를 AI로 연결",
+        "focus": true
+      },
+      {
+        "label": "DESIGN ACTION",
+        "value": "Bentley, MicroStation 모델 조회·수정 AI 기술 미리보기"
+      },
+      {
+        "label": "FIELD SAFETY",
+        "value": "울산항만공사, 이동식 AI 카메라·위험성평가 적용"
+      },
+      {
+        "label": "TIME WINDOW",
+        "value": "2026-11-16~2026-11-23 KST"
+      }
+    ],
+    "news": [
+      {
+        "id": "20261123-dx-terabase-construct-ai-ces",
+        "title": "Terabase, 드론·장비·품질·발전량을 잇는 태양광 시공 시스템 공개",
+        "category": "건설DX",
+        "importance": 5,
+        "featured": true,
+        "summary": "Terabase는 11월 16일 대규모 태양광·저장·풍력 프로젝트용 Construct의 새 버전을 발표했다. 내장 AI 에이전트가 일일 드론 영상과 현장 기록을 이용해 계획 대비 차이를 찾고 보고서와 화면을 구성한다. 장비 비콘으로 위치·유휴시간을 추적하고, 시공 요소별 품질 기록과 준공 후 발전량을 설계 에너지 모델에 연결한다.",
+        "insight": "현장 데이터의 수집, 공정 편차 확인, 품질 조치, 운영 성능 검증을 한 흐름에 묶으려는 방향이다. 발표된 처리 범위와 성능 수치는 회사 설명으로, 현장별 실효성은 별도 검증이 필요하다.",
+        "whyItMatters": "토공·설치·검사 데이터가 분리되면 매립 전 결함 확인과 준공 기록 인계가 늦어진다. 요소별 이력을 같은 좌표·식별자로 관리해야 후속 조치가 가능하다.",
+        "recommendedAction": "태양광 또는 반복 설치 현장 한 곳에서 드론 관측과 실제 시공 수량의 차이, 결함 발견 시점, 장비 유휴시간, 준공 인계 기록의 완전성을 측정한다.",
+        "source": "Terabase Energy",
+        "sourceType": "공식 발표",
+        "published": "2026-11-16",
+        "region": "해외·미국",
+        "url": "https://www.terabase.energy/resources/terabase-launches-the-first-ai-construction-execution-system-for-utility-scale-solar-adding-ai-native-project-oversight-equipment-tracking-and-energy-intelligence",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-23"
+      },
+      {
+        "id": "20261123-ai-bentley-microstation-mcp-preview",
+        "title": "Bentley, MicroStation 2026.2에 AI 모델 조회·수정 기능 미리보기 개방",
+        "category": "건설AI",
+        "importance": 5,
+        "featured": false,
+        "summary": "Bentley는 11월 18일 MicroStation 2026.2 사용자 전체에 MicroStation MCP 기술 미리보기를 제공한다고 밝혔다. MCP를 지원하는 AI 도구가 열린 설계 모델의 요소·속성을 조회하고, MicroStation Python을 통해 형상을 생성·수정하거나 반복 작업 스크립트를 만들 수 있다. 상용 출시는 MicroStation 2027을 목표로 한다.",
+        "insight": "AI가 CAD 사용법 안내에서 실제 모델 작업으로 이동했다. 현재 단계는 기술 미리보기이며, Bentley도 결과의 그럴듯한 오류를 사람이 검토해야 한다고 설명한다.",
+        "whyItMatters": "도면을 직접 바꾸는 에이전트는 설계 생산성을 높일 수 있지만, 잘못된 형상과 기준 위반이 후속 공정으로 전파될 위험이 있다.",
+        "recommendedAction": "샘플 모델에서 읽기·쓰기 권한을 분리하고 변경 전후 비교, 설계기준 검토, 승인 및 되돌리기 절차를 확인한다.",
+        "source": "Bentley Systems",
+        "sourceType": "공식 발표",
+        "published": "2026-11-18",
+        "region": "해외·미국",
+        "url": "https://www.bentley.com/en/blog/microstation-mcp-ai/",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-23"
+      },
+      {
+        "id": "20261123-smart-upa-ai-port-safety",
+        "title": "울산항만공사, 항만 건설현장에 이동식 AI 카메라·위험성평가 도입",
+        "category": "스마트건설",
+        "importance": 4,
+        "featured": false,
+        "summary": "울산항만공사는 11월 20일 일부 항만 유지보수 현장에 이동식 AI 감시 카메라와 AI 위험성평가 시스템을 도입했다고 밝혔다. AI가 만든 위험요인 보고서를 위험성평가, 작업 전 안전회의, 맞춤형 교육에 연결한다. 지난 9월 도입한 AI 안전모와 함께 현장별 안전관리 범위를 넓히고 있다.",
+        "insight": "영상 감지 결과를 단순 경보에 그치지 않고 작업 전 위험 검토와 교육 자료로 이어가는 운영 사례다. 사고 감소 효과는 아직 공개되지 않았다.",
+        "whyItMatters": "고정 카메라가 포착하지 못하는 이동 작업 구역과 근로자 시야의 위험요인을 보완할 수 있다. 경보의 정확도와 조치 이력 관리가 중요하다.",
+        "recommendedAction": "현장별 탐지 정확도, 오경보, 위험요인 조치시간, 안전회의 반영률을 기록하고 실제 사고·아차사고 지표와 대조한다.",
+        "source": "뉴시스",
+        "sourceType": "언론 보도",
+        "published": "2026-11-20",
+        "region": "국내",
+        "url": "https://www.newsis.com/view/NISX20261120_0003876816",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-23"
+      },
+      {
+        "id": "20261123-ai-linarc-lia-documents",
+        "title": "Linarc Lia, 도면·시방서·계약서를 승인 가능한 프로젝트 기록으로 전환",
+        "category": "건설AI",
+        "importance": 4,
+        "featured": false,
+        "summary": "Linarc는 11월 17일 AI 보조 기능 Lia를 출시했다. 발표에 따르면 Lia는 도면 목록을 작성하고 개정 도면의 차이를 찾으며, 시방서에서 서브미털 목록을 만들고 계약서의 공정·지급·통지 조건을 추출한다. 결과마다 원문 위치와 신뢰도 정보를 붙이고 담당자가 승인한 뒤 공유하도록 설계했다.",
+        "insight": "문서 요약을 넘어 프로젝트 관리 시스템의 실제 기록 생성으로 AI 적용 범위가 넓어졌다. 정확도나 시간 절감의 독립 검증 자료는 공개되지 않았다.",
+        "whyItMatters": "도면 개정 누락과 계약상 통지기한 누락은 재작업과 분쟁으로 이어질 수 있다. 원문 연결과 사람의 승인 단계가 필수다.",
+        "recommendedAction": "종료된 프로젝트 한 건으로 서브미털 누락률, 도면 변경 탐지율, 계약 조건 추출 오류와 검토 시간을 측정한다.",
+        "source": "Construction Metrics",
+        "sourceType": "언론 보도",
+        "published": "2026-11-18",
+        "region": "해외·미국",
+        "url": "https://constructionmetrics.com/2026/11/18/linarc-lia-submittal-registers-drawing-revisions/",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-23"
+      },
+      {
+        "id": "20261123-ax-howd-planby-code-drawing-review",
+        "title": "하우드·플랜바이, 건축법규 검색과 CAD 피난거리 검토 AI 시범 적용",
+        "category": "건설AX",
+        "importance": 3,
+        "featured": false,
+        "summary": "하우드엔지니어링과 플랜바이테크놀로지스는 11월 18일 건축설계 업무의 AI 전환을 위한 교육·기술 검증 결과를 공개했다. 법령 검색 도구는 답과 함께 관련 법령·질의회신 원문을 제공한다. AutoCAD 도면에서 피난거리와 방화구획 면적 계산을 지원하는 에이전트는 공동주택 도면으로 시범 검증했다.",
+        "insight": "설계 조직이 교육, 실제 도면 적용, 검증 절차를 함께 설계한 사례다. 도구는 시범 적용 단계로 법규 판정이나 인허가 성과가 입증된 것은 아니다.",
+        "whyItMatters": "피난·방화 검토는 도면 변경 때 반복되며 기준 조항과 계산 근거를 함께 확인해야 한다.",
+        "recommendedAction": "기존 공동주택 도면에서 AI 계산값과 전문가 검토값을 대조하고, 법령 버전·지역 조례·원문 인용의 정확도를 확인한다.",
+        "source": "전자신문",
+        "sourceType": "언론 보도",
+        "published": "2026-11-18",
+        "region": "국내",
+        "url": "https://www.etnews.com/20261116000325",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-23"
+      }
+    ],
+    "emptyCategories": {
+      "Smart Construction": "이번 주에는 기존 아카이브와 중복되지 않고 최초 발행일 및 직접 열리는 원문을 확인할 수 있는 별도 해외 건설로봇·자율장비 발표를 선별하지 않았다."
+    },
+    "implications": [
+      {
+        "title": "현장 데이터는 요소별 이력으로 묶는다",
+        "body": "드론 영상, 장비 위치, 품질검사, 시공 수량을 같은 대상과 위치에 연결해야 편차 발견부터 조치·인계까지 추적할 수 있다."
+      },
+      {
+        "title": "AI의 쓰기 권한에는 검토·되돌리기가 필요하다",
+        "body": "CAD 수정과 계약·시방서 기반 기록 생성은 원본 업무에 영향을 준다. 변경 전후 비교, 원문 인용, 사람의 승인과 롤백 절차를 마련한다."
+      },
+      {
+        "title": "시범·미리보기 성과를 현장 운영과 구분한다",
+        "body": "제품 발표와 시범 검증은 실제 공정 성과를 보장하지 않는다. 동일 조건의 시간, 오류, 재작업, 안전 지표로 적용 범위를 판단한다."
+      }
+    ],
+    "closing": "<span>이번 주의 판단:</span> AI의 가치는 모델이 만든 답보다 현장 기록에 연결되는 조치와 검증 가능한 승인 과정에서 드러난다."
+  },
+  {
     "date": "2026-11-16",
     "displayDate": "2026년 11월 16일 · 월요일 · 주간 브리핑",
     "headline": "<strong>피지컬 AI는 인프라 현장으로, 건설 AI는 연결된 프로젝트 업무로 확대됐다</strong>",
