@@ -1,5 +1,180 @@
 [
   {
+    "date": "2026-11-30",
+    "displayDate": "2026년 11월 30일 · 월요일 · 주간 브리핑",
+    "headline": "<strong>건설 AI의 실행 범위가 설계·공정·장비로 넓어지고, 공통 데이터와 승인 체계의 중요성이 커졌다</strong>",
+    "executiveSummary": [
+      "이번 주에는 현대건설의 실제 정수장 AI·BIM 협업 적용과 NHS 잉글랜드의 11개 병원사업 데이터 표준화 계약이 눈에 띈다. 설계·시공 정보를 공통 환경에서 연결하고 변경 이력을 관리하는 역량이 개별 AI 기능만큼 중요해지고 있다.",
+      "중국 업체들은 자연어 명령 기반 무인 굴착기를 전시 시연했고, 국내 KCC는 자율주행 바닥 도장로봇으로 수상했다. 해외 모듈러 공장과 견적 기반 공정표 AI도 공개됐지만, 발표·베타·전시 시연을 실제 현장 성과와 구분해 평가해야 한다.",
+      "경영진은 도입 기능별로 데이터 연결 범위, 사람의 승인 지점, 오류 시 되돌리기, 현장 성과 지표를 함께 요구할 필요가 있다."
+    ],
+    "signals": [
+      {
+        "label": "WEEKLY FOCUS",
+        "value": "현대건설, 정수장 설계·시공에 생성형 AI·BIM·CDE 적용",
+        "focus": true
+      },
+      {
+        "label": "PHYSICAL AI",
+        "value": "LiuGong, 자연어 명령 굴착기와 무인 장비 협업 시연"
+      },
+      {
+        "label": "DATA GOVERNANCE",
+        "value": "NHS, 11개 병원사업의 공간·설비·BIM 표준 통합"
+      },
+      {
+        "label": "TIME WINDOW",
+        "value": "2026-11-23~2026-11-30 KST"
+      }
+    ],
+    "news": [
+      {
+        "id": "20261130-ax-hyundai-generative-bim-cde",
+        "title": "현대건설, 정수장·철도 프로젝트의 생성형 AI·BIM 협업 성과 공개",
+        "category": "건설AX",
+        "importance": 5,
+        "featured": true,
+        "summary": "현대건설은 11월 27일 스마트건설 챌린지의 단지·주택, BIM, 철도 3개 분야 수상 결과를 발표했다. 강북정수장 증설공사에서는 건화·태성SNI·두아즈와 공공데이터, BIM 모델, 도면, 구조해석, 공정 정보를 CDE로 연결해 3D 지층·구조물 모델링과 장비 시뮬레이션 업무를 자동화했다. 대장~홍대 광역철도 사업에는 AI·BIM 기반 설계·시공·운영 정보 연계 체계를 제시했다.",
+        "insight": "현장 단위 AI 도구를 설계·시공의 공통 데이터 환경에 묶은 적용 사례다. 수상과 적용 사실은 확인되지만 생산성 향상 수치는 발표에 제시되지 않았다.",
+        "whyItMatters": "지반, 구조, 장비, 공정 데이터가 프로젝트마다 분리되면 설계 변경과 현장 이슈의 영향 추적이 늦어진다. AI 자동화는 공통 식별자와 승인 이력이 있어야 재현 가능하다.",
+        "recommendedAction": "정수장·철도형 복합 프로젝트에서 BIM 요소와 공정·장비·안전 데이터의 연결률, 설계 변경 검토 시간, 검토자 승인 이력을 측정한다.",
+        "source": "현대건설",
+        "sourceType": "공식 발표",
+        "published": "2026-11-27",
+        "region": "국내 · 현장 적용·수상",
+        "url": "https://newsroom.hdec.kr/kr/company/press_view.aspx?CompanyPressSeq=770",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30",
+        "relatedTo": "20261109-smart-hyundai-q-pocket-qcon-v3",
+        "updateNote": "기존 큐포켓·큐콘 품질관리 소개와 달리 강북정수장 생성형 AI·BIM 협업 설계 적용 및 철도 전 생애주기 통합 관리 체계의 수상·적용 내용을 새로 공개했다."
+      },
+      {
+        "id": "20261130-smart-liugong-netease-ai-excavator",
+        "title": "LiuGong·NetEase, 자연어 명령으로 작업하는 AI 굴착기 922FE 시연",
+        "category": "Smart Construction",
+        "importance": 5,
+        "featured": false,
+        "summary": "LiuGong은 11월 26일 NetEase LingDong과의 전략적 협력 및 922FE 무인 전기 굴착기 공개를 발표했다. 회사 설명에 따르면 장비는 Lingjue 2.0 모델로 자연어 지시를 해석하고 주변을 인지해 굴착·장애물 회피·트럭 상차 경로를 계획한다. 바우마 차이나 시연장에서는 무인 로더와 덤프트럭 등과 함께 작동하는 장면을 선보였다.",
+        "insight": "장비 한 대의 자동 작업에서 여러 장비의 협업으로 관심이 넓어지고 있다. 근거는 전시 시연이며 일반 건설현장의 지속 운행이나 양산 성과를 입증한 것은 아니다.",
+        "whyItMatters": "굴착·상차·운반의 병목은 장비 사이 대기와 안전구역 관리에서 발생한다. 실제 적용은 생산량뿐 아니라 작업자 접근, 비상정지, 원격 개입 조건을 검증해야 한다.",
+        "recommendedAction": "현장 도입을 검토할 때 작업 사이클 시간, 수동 개입 빈도, 장애물 인식 오류, 통신 장애·비상정지 시험 기준을 요구한다.",
+        "source": "LiuGong",
+        "sourceType": "공식 발표",
+        "published": "2026-11-26",
+        "region": "해외 · 중국·전시 시연",
+        "url": "https://www.prnewswire.com/news-releases/liugong-showcases-advanced-equipment-and-intelligent-technologies-at-bauma-china-2026-302951046.html",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "id": "20261130-dx-nhs-drofus-hospital-bim",
+        "title": "NHS 잉글랜드, 11개 병원사업의 공간·설비·BIM 표준을 dRofus로 통합",
+        "category": "건설DX",
+        "importance": 5,
+        "featured": false,
+        "summary": "Nemetschek은 11월 23일 영국 NHS 잉글랜드의 New Hospital Programme 1차 병원사업 11건에 dRofus 서비스 계약을 체결했다고 밝혔다. 공간계획표, 실별 데이터, 의료장비 계획, 산업화 건설 수요 정보를 중앙에서 관리하고 BIM·설계 시스템과 연결한다. 기존 협력사를 통해 제공되던 표준 데이터 운영을 프로그램이 직접 통제하는 구조로 전환한다.",
+        "insight": "다수 프로젝트의 공간·설비 요구사항을 단일 표준과 변경 이력으로 관리하는 발주자 주도 데이터 거버넌스 사례다. 발표된 MCP·AI 활용은 향후 방향이며 현재 구현 성과로 해석해서는 안 된다.",
+        "whyItMatters": "병원은 실별 기능과 장비 요구가 복잡해 프로젝트마다 다른 기준을 쓰면 설계·조달·운영 인계에 재작업이 생긴다. 표준 데이터와 권한·검증 체계가 핵심 기반이다.",
+        "recommendedAction": "복수 프로젝트를 발주하는 조직은 공간·장비·BIM 속성의 공통 사전, 변경 승인권, 자동 검증 규칙, 운영 인계 항목을 먼저 정의한다.",
+        "source": "Nemetschek Group",
+        "sourceType": "공식 발표",
+        "published": "2026-11-23",
+        "region": "해외 · 영국·공공 발주",
+        "url": "https://nemetschek.prezly.com/nhs-england-awards-nemetschek-brand-drofus-contract-to-support-hospital-20-across-the-new-hospital-programme",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "id": "20261130-smart-kcc-autonomous-floor-painting",
+        "title": "KCC, 자율주행 바닥 도장로봇으로 스마트건설 챌린지 수상",
+        "category": "스마트건설",
+        "importance": 4,
+        "featured": false,
+        "summary": "KCC는 11월 26일 자율주행 바닥 도장로봇 SMART CANVAS가 스마트건설 챌린지 단지·주택 분야 최우수혁신상을 받았다고 발표했다. 장비는 주변을 인식해 지정된 바닥 구역을 자율 주행하며 도장하도록 개발됐다. 회사는 반복 작업의 품질 균일화와 작업 부담 완화를 기대한다.",
+        "insight": "재료 제조사가 현장 시공 장비까지 개발한 사례다. 공개 자료는 수상과 기능 설명에 집중되어 있어 실제 시공 생산성·도막 품질·안전 효과를 수치로 확인할 수 없다.",
+        "whyItMatters": "넓은 바닥 도장은 반복성이 높지만 복잡한 현장 동선과 표면 상태에 따라 품질 편차가 생긴다. 자율 로봇의 가치는 현장 조건별 재작업 감소로 입증해야 한다.",
+        "recommendedAction": "시험 현장에서 면적당 작업시간, 도막 두께 편차, 미도장·중복 구역, 작업자 개입 횟수를 기존 방식과 비교한다.",
+        "source": "KCC",
+        "sourceType": "공식 발표",
+        "published": "2026-11-26",
+        "region": "국내 · 건설로봇·수상",
+        "url": "https://www.kccworld.co.kr/media/news/view.do?seqBoard=7192",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "id": "20261130-ai-vereyo-estimate-to-schedule-beta",
+        "title": "Vereyo, 도면 견적을 공정표·작업·발주 일정으로 잇는 AI 베타 공개",
+        "category": "건설AI",
+        "importance": 4,
+        "featured": false,
+        "summary": "Vereyo는 11월 25일 견적 결과를 바탕으로 공정표, 작업 목록, 확인 질문과 발주일을 초안으로 만드는 프로젝트 관리 베타를 공개했다. 사용자가 각 항목을 검토한 뒤 추가하며, 같은 프로젝트에서 RFI, 변경계약, 실비·예산, 문서를 관리하도록 설계했다. 현재 초대받은 시공사에만 제공된다.",
+        "insight": "물량·견적 데이터가 시공 실행계획의 입력으로 이어지는 제품 방향이다. 베타 단계이며 일정 정확도나 현장 성과는 검증되지 않았다.",
+        "whyItMatters": "견적과 공정이 별도 파일로 남으면 수량·납기·작업 순서가 어긋나도 늦게 발견된다. 초안의 가정과 담당자 검토를 남겨야 실제 일정에 반영할 수 있다.",
+        "recommendedAction": "종료된 소규모 프로젝트 견적을 입력해 AI 공정 초안과 실제 작업·발주일을 대조하고 누락 작업, 비현실적 기간, 수정 시간을 기록한다.",
+        "source": "Vereyo",
+        "sourceType": "공식 발표",
+        "published": "2026-11-25",
+        "region": "해외 · 미국·초대 대상 베타",
+        "url": "https://www.vereyo.com/blog/vereyo-suite-beta",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "id": "20261130-dx-siemens-ice-engineering-twin",
+        "title": "Siemens·ICE, 수소·재생에너지 설계의 공정모델과 엔지니어링 데이터를 연결",
+        "category": "건설DX",
+        "importance": 4,
+        "featured": false,
+        "summary": "Siemens는 11월 24일 InterContinental Energy의 P2(H2)Node 설계를 위해 gPROMS 공정모델과 COMOS 엔지니어링 데이터 환경을 결합한다고 발표했다. 재생에너지 공급과 수소 생산 설비의 구성을 디지털 트윈에서 비교하고, 장비·사양·문서를 관리해 기본설계 패키지로 연결한다. 현재 투자 결정 전 설계 최적화 단계다.",
+        "insight": "운영 단계 복제에 그치지 않고 초기 기본설계와 프로젝트별 변형 관리에 디지털 트윈을 적용한다. 발표된 비용 절감 전망은 사업자의 기대치로 실증 결과가 아니다.",
+        "whyItMatters": "대형 에너지 인프라는 공정, 장비, 도면, 비용의 설계 변경이 서로 영향을 준다. 모델과 엔지니어링 데이터의 버전 일치가 조달·시공 위험을 좌우한다.",
+        "recommendedAction": "유사 플랜트 사업에서는 공정모델과 장비·P&ID 데이터의 변경 연계, 대안별 비용 가정, FEED 승인 이력의 추적 가능성을 점검한다.",
+        "source": "Siemens",
+        "sourceType": "공식 발표",
+        "published": "2026-11-24",
+        "region": "해외 · 호주·기본설계",
+        "url": "https://news.siemens.com/en-us/intercontinental-energy-world-first-digital-twin/",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "id": "20261130-sc-mulk-uniqube-robotic-modular",
+        "title": "Mulk, BIM 도면을 로봇 제작·현장 설치로 잇는 모듈러 공장 공개",
+        "category": "Smart Construction",
+        "importance": 4,
+        "featured": false,
+        "summary": "Mulk International은 11월 26일 UAE 샤르자에 로봇 기반 경량철골 제작과 자동화 프리캐스트 설비를 공개했다. 보도에 따르면 UNIQUBE OS는 건축 도면·BIM 모델을 기계 작업지시로 바꾸고 생산 일정, 자재, 품질, 물류와 현장 설치 기록을 연결한다. 주택·상업시설과 모듈러 설비를 대상으로 한다.",
+        "insight": "설계 모델에서 공장 제작, 물류, 현장 조립까지 같은 부품 정보를 이어가는 OSC 사례다. 공개된 생산능력은 계획치이며 실제 납품 성과와 구분해야 한다.",
+        "whyItMatters": "공장 자동화가 빨라도 현장 설치 순서와 부품 추적이 어긋나면 대기·재작업이 커진다. BIM 요소와 제작·배송·설치 식별자의 일관성이 중요하다.",
+        "recommendedAction": "모듈러 도입 검토 시 설계 변경 반영시간, 공장 불량률, 배송 누락, 현장 설치 대기시간을 부품 ID 기준으로 추적한다.",
+        "source": "Gulf Construction / TradeArabia",
+        "sourceType": "언론 보도",
+        "published": "2026-11-26",
+        "region": "해외 · UAE·공장 공개",
+        "url": "https://www.gulfconstructiononline.com/ArticleTA/490343/mulk-unveils-robotic-factory-powered-by-uniqube-os",
+        "linkStatus": "verified",
+        "checkedAt": "2026-11-30"
+      }
+    ],
+    "emptyCategories": {},
+    "implications": [
+      {
+        "title": "AI 적용의 단위는 프로젝트 데이터 흐름",
+        "body": "BIM, 지반, 공정, 장비, 설비 요구를 공통 식별자와 변경 이력으로 연결해야 자동화 결과를 설계·시공·운영까지 재사용할 수 있다."
+      },
+      {
+        "title": "로봇 시연과 현장 성과를 분리",
+        "body": "전시·수상·공장 발표는 상용 현장의 지속 생산성을 증명하지 않는다. 작업 사이클, 개입 빈도, 품질 편차, 안전 정지와 재작업을 같은 조건에서 측정한다."
+      },
+      {
+        "title": "자동 생성 결과에는 검토와 승인 단계",
+        "body": "견적에서 공정표를 만들거나 설계 모델을 바꿀 때 입력 가정, 원본 버전, 담당자 검토, 되돌리기와 책임 범위를 기록한다."
+      }
+    ],
+    "closing": "<span>이번 주의 판단:</span> 현장에 쓸 AI의 기준은 자동화 시연보다 연결된 데이터, 승인 가능한 결과, 반복 측정되는 성과다."
+  },
+  {
     "date": "2026-11-23",
     "displayDate": "2026년 11월 23일 · 월요일 · 주간 브리핑",
     "headline": "<strong>건설 AI는 도면·계약의 실행 기록으로 들어오고, 현장 데이터는 공정·품질·운영을 잇는다</strong>",
