@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-07",
+    "displayDate": "2026년 12월 7일 · 월요일 · 주간 브리핑",
+    "headline": "<strong>현장 로봇은 순찰·토공으로, 건설 데이터는 운영 단계로 확장되고 있다</strong>",
+    "executiveSummary": [
+      "이번 주에는 일본 시미즈건설의 자율 순찰로봇 개발, 미국 TerraFirma의 로봇 토공 사업 확대, 인천공항의 BIM 기반 시설관리 도입이 확인됐다.",
+      "경영진은 시연 단계와 실제 운영 단계를 구분해 성능을 검증하고, AI가 다루는 도면·현장·자산 데이터의 승인 및 보안 규칙을 함께 정해야 한다."
+    ],
+    "signals": [
+      {
+        "label": "WEEKLY FOCUS",
+        "value": "시미즈건설, 4족 자율 순찰로봇 연내 현장 선행 도입 계획",
+        "focus": true
+      },
+      {
+        "label": "ROBOTIC EARTHWORKS",
+        "value": "TerraFirma, 로봇 토공 확장에 2억 9천만 달러 조달"
+      },
+      {
+        "label": "LIFECYCLE BIM",
+        "value": "인천공항, 건설 BIM 데이터를 시설물 점검 이력과 연결"
+      },
+      {
+        "label": "TIME WINDOW",
+        "value": "2026-11-30~2026-12-07 KST"
+      }
+    ],
+    "news": [
+      {
+        "id": "20261207-smart-shimizu-robo-buddy-crew",
+        "title": "시미즈건설, 4족 자율 순찰로봇 ‘Robo Buddy Crew’ 개발",
+        "category": "스마트건설",
+        "importance": 5,
+        "featured": true,
+        "summary": "시미즈건설은 XNOVA와 함께 도면·LiDAR로 경로를 찾고 360도 카메라로 자재·작업자 배치와 공정 상태를 기록하는 4족 순찰로봇을 개발했다고 12월 1일 발표했다. 결과를 평면도와 디지털 트윈에 표시하며, 연내 자사 현장에 선행 도입할 계획이다. 월 약 30만 엔의 도입비와 최대 4시간 가동은 회사 발표치다.",
+        "insight": "현장 순찰에서 위치 인식, 이미지 판독, 평면도 기반 보고까지 한 흐름으로 묶었다. 개발 및 도입 계획이 발표됐으나 반복 현장 운영 성과는 아직 확인되지 않았다.",
+        "whyItMatters": "순찰은 안전·자재·인력·공정 정보를 매일 수집하는 업무다. 같은 좌표와 도면 기준으로 기록하면 현장 상태를 프로젝트 데이터와 연결하기 쉬워진다.",
+        "recommendedAction": "선행 현장에서 계단·경사로 통과, 장애물 회피, 오인식, 충전 시간을 포함한 순찰 완료율과 담당자의 검증 시간을 측정한다.",
+        "source": "시미즈건설",
+        "sourceType": "공식 발표",
+        "published": "2026-12-01",
+        "region": "일본 · 개발·도입 계획",
+        "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026050.html",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "id": "20261207-global-terrafirma-series-b",
+        "title": "TerraFirma, 로봇 토공 확대 위해 2억 9천만 달러 투자 유치",
+        "category": "Smart Construction",
+        "importance": 5,
+        "featured": false,
+        "summary": "투자사 Felicis는 12월 1일 TerraFirma의 2억 9천만 달러 시리즈 B 투자를 주도했다고 밝혔다. TerraFirma는 기존 굴착기·불도저를 개조해 반복 토공을 자동화하고, 텍사스 운영센터의 조종자가 여러 장비를 감독·필요 시 직접 제어하는 방식으로 토공 프로젝트를 수행한다. 투자사 설명에 따르면 장비 80대와 18건 이상의 프로젝트 실적이 있다.",
+        "insight": "로봇을 판매하는 모델을 넘어 시공 성과를 직접 계약하는 사업 형태다. 장비 수와 실적은 투자사 발표이며 현장별 생산성은 독립 검증 자료가 필요하다.",
+        "whyItMatters": "자율화의 경제성은 완전 무인 수준뿐 아니라 한 명의 숙련 조종자가 여러 장비를 안전하게 감독할 수 있는 운영 설계에 달려 있다.",
+        "recommendedAction": "토공 파일럿에서 조종자 1인당 장비 수, 원격 개입 시간, 장비 가동률, 품질 재작업, 안전 정지 빈도를 기존 방식과 비교한다.",
+        "source": "Felicis",
+        "sourceType": "공식 발표",
+        "published": "2026-12-01",
+        "region": "미국 · 투자·현장 운영",
+        "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "id": "20261207-ai-daewoo-plant-drawings",
+        "title": "대우건설, 플랜트 도면 연결관계 분석 AI와 자율 측량로봇 공개",
+        "category": "건설AI",
+        "importance": 4,
+        "featured": false,
+        "summary": "대우건설은 12월 4일 보도자료에서 플랜트 설계도면의 계기·배관·설비 정보를 읽고 연결관계를 정리하는 AI 기술과 매립 현장용 자율주행 측량 관리 시스템을 소개했다. 도면 분석 결과는 엔지니어가 최종 확인하며, 측량로봇은 개발 중인 기술이다. 11월 25~27일 전시에서 공개한 내용을 이번에 설명했다.",
+        "insight": "도면을 개별 객체보다 설비 간 연결 데이터로 바꾸는 시도가 설계 검토와 후속 프로그램 연계에 유용하다. 측량 시스템은 상용 현장 성과로 해석하면 안 된다.",
+        "whyItMatters": "플랜트 설계의 계기·배관 연결관계가 구조화되면 변경 영향, 간섭, 수량 검토를 자동화할 수 있지만 도면 버전과 사람의 최종 승인 정보가 필수다.",
+        "recommendedAction": "도면 종류별 인식 정확도, 연결관계 누락·오판 사례, 엔지니어 검토 시간, 타 설계 프로그램으로의 내보내기 품질을 측정한다.",
+        "source": "대우건설",
+        "sourceType": "공식 발표",
+        "published": "2026-12-04",
+        "region": "국내 · 기술 공개·개발 중",
+        "url": "https://www.daewooenc.com/news/news-view?idx=15782",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "id": "20261207-dx-incheon-airport-bim-fm",
+        "title": "인천공항, 건설 BIM 정보를 시설물 유지관리 시스템에 연결",
+        "category": "건설DX",
+        "importance": 4,
+        "featured": false,
+        "summary": "인천국제공항공사는 건설 단계에서 축적한 제2여객터미널·탑승동 등의 BIM 데이터를 시설 운영에 쓰는 스마트 관리 시스템을 도입했다고 12월 3일 밝혔다. 담당자는 웹 뷰어에서 3D 시설물을 선택해 제원과 주요 점검 이력을 조회할 수 있다. 공사는 2035년까지 주요 시설물의 디지털 트윈 구현을 추진할 계획이다.",
+        "insight": "설계·시공 모델을 운영 자산과 점검 이력으로 이어간 사례다. 현재 도입된 웹 기반 BIM 조회와 향후 디지털 트윈 계획을 구분해야 한다.",
+        "whyItMatters": "준공 시점에 BIM 객체와 시설 자산 ID를 연결하지 않으면 운영팀이 모델을 다시 정리해야 한다. 점검 이력까지 연결해야 유지관리 가치가 생긴다.",
+        "recommendedAction": "시설물 BIM 객체와 자산대장 매칭률, 점검 이력 누락률, 검색 소요 시간, 운영 단계의 모델 갱신 책임을 확인한다.",
+        "source": "연합뉴스",
+        "sourceType": "언론 보도",
+        "published": "2026-12-03",
+        "region": "국내 · 운영 시스템 도입",
+        "url": "https://www.yna.co.kr/view/AKR20261203108600065",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "id": "20261207-ax-jones-walker-governance-survey",
+        "title": "미 건설업 AI 조사, 도입에 비해 정보 보호·계약 통제 부족",
+        "category": "건설AX",
+        "importance": 4,
+        "featured": false,
+        "summary": "미국 법률회사 Jones Walker는 건설업 경영진·관리자 125명을 조사한 결과를 12월 1일 공개했다. 응답자의 92%는 AI 도구를 통한 기밀정보 노출을 우려했지만, 이를 막는 공식 통제는 41%에 그쳤다. 62%는 지난 1년간 프로젝트·발주자·회사 정보를 활용한 직원의 무단 AI 사용을 경험했다고 답했다.",
+        "insight": "미국 표본 125명에 기반한 자기보고 조사로 전체 건설업에 일반화할 수 없다. 다만 프로젝트 데이터가 여러 계약 당사자를 거친다는 건설 AX의 운영 과제를 보여준다.",
+        "whyItMatters": "설계·계약·견적·시공 문서를 외부 AI에 입력할 때 발주자 데이터 권리, 보관 기간, 결과물 책임이 불명확하면 프로젝트 위험이 커진다.",
+        "recommendedAction": "허용 AI 도구와 입력 가능 데이터 분류를 정하고, 발주자·설계사·협력사 계약에 AI 사용 고지, 자료 보관, 출력 검토 책임을 명시한다.",
+        "source": "Jones Walker",
+        "sourceType": "공식 발표",
+        "published": "2026-12-01",
+        "region": "미국 · 건설업 설문",
+        "url": "https://www.joneswalker.com/en/insights/jones-walker-unveils-2026-ai-and-cybersecurity-survey-highlighting-ai-governance-gap-in-the-construction-industry.html",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "emptyCategories": {},
+    "implications": [
+      {
+        "title": "로봇 성과는 반복 현장에서 검증",
+        "body": "순찰로봇과 자율 토공은 개발 발표, 선행 도입, 실제 시공 수행 단계를 구분해야 한다. 가동률·사람의 개입·품질·안전을 같은 조건에서 비교한다."
+      },
+      {
+        "title": "BIM과 AI의 공통 기반은 식별자와 이력",
+        "body": "도면의 설비 연결관계와 공항 시설물의 자산·점검 이력을 연결하려면 객체 ID, 원본 버전, 갱신 책임을 프로젝트에서 운영까지 유지해야 한다."
+      },
+      {
+        "title": "AI 통제는 프로젝트 계약까지 확장",
+        "body": "허용 도구와 기밀정보 입력 기준을 정하고 발주자·설계사·협력사의 데이터 이용, 검토, 책임 범위를 계약과 업무 흐름에 반영한다."
+      }
+    ],
+    "closing": "<span>이번 주의 판단:</span> 현장 AI의 확대 속도에 맞춰 로봇 성능 검증, 데이터 연속성, 계약상 통제를 함께 설계해야 한다."
+  },
+  {
     "date": "2026-11-30",
     "displayDate": "2026년 11월 30일 · 월요일 · 주간 브리핑",
     "headline": "<strong>건설 AI의 실행 범위가 설계·공정·장비로 넓어지고, 공통 데이터와 승인 체계의 중요성이 커졌다</strong>",
