@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-14",
+    "displayDate": "2026년 12월 14일 · 월요일 · 주간 브리핑",
+    "headline": "<strong>디지털 건설기준이 AI 설계 검토의 기반으로, 현장 데이터는 실행 판단의 핵심으로 이동한다</strong>",
+    "executiveSummary": [
+      "국토교통부가 7개 시설물 분야의 건설기준 디지털화를 마치고 내년 상반기 시범운영·공개 계획을 밝혔다. 이번 주 기업 발표에서는 플랜트 배관 자동설계, 드론·BIM 기반 현장 상태 관리, 공장 제작형 설비 모듈의 적용 준비가 확인됐다.",
+      "경영진은 자동화 기술의 시연과 현장 검증을 구분하고, 기준 버전·설계 모델·실제 현장 데이터가 같은 업무 흐름에서 검토되도록 우선순위를 정할 필요가 있다."
+    ],
+    "signals": [
+      {
+        "label": "WEEKLY FOCUS",
+        "value": "국토부, 7개 분야 디지털 건설기준 구축 완료",
+        "focus": true
+      },
+      {
+        "label": "ENGINEERING AI",
+        "value": "에스엘즈, 플랜트 배관 경로 자동설계·Revit 연동 공개"
+      },
+      {
+        "label": "SITE DATA",
+        "value": "메이사, 드론·BIM·현장 실측을 같은 좌표·시간축으로 연결 제안"
+      },
+      {
+        "label": "TIME WINDOW",
+        "value": "2026-12-07~2026-12-14 KST"
+      }
+    ],
+    "news": [
+      {
+        "id": "20261214-dx-molit-digital-construction-standards",
+        "title": "국토부, 7개 시설물 분야 건설기준 디지털화 완료",
+        "category": "건설DX",
+        "importance": 5,
+        "featured": true,
+        "summary": "국토교통부는 12월 9일 교량·건축·도로·철도·터널·공동구·설비 등 7개 분야의 건설기준을 컴퓨터와 AI가 읽을 수 있는 데이터로 전환했다고 발표했다. 현행 기준은 설계기준 523개와 표준시방서 691개 등 1,214개 코드로 구성된다. 디지털 기준은 2027년 상반기까지 시범운영과 보완을 거쳐 무료 공개할 계획이다.",
+        "insight": "문서 형태의 기술기준을 조건별 자동 검색·검토에 쓸 수 있는 데이터로 바꾼 인프라 구축 단계다. 자동 검토의 전면 시행이나 정확도 검증이 끝났다는 의미는 아니다.",
+        "whyItMatters": "설계도면·BIM 요소와 적용 기준을 연결하면 철근 배치·단면적 등 반복 검토의 추적성이 높아질 수 있다. 기준 개정 시 버전 동기화와 검토 책임이 관건이다.",
+        "recommendedAction": "자사 설계 검토 항목을 기준 코드·조항·버전과 매핑하고, 2027년 시범 공개 때 BIM 모델 기반 자동 검토의 정확도와 담당자 승인 절차를 시험한다.",
+        "source": "국토교통부",
+        "sourceType": "공식 발표",
+        "published": "2026-12-09",
+        "region": "국내 · 건설기준 데이터 구축",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792837",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "id": "20261214-ai-slz-piping-route-ar",
+        "title": "에스엘즈, 플랜트 배관 경로 AI 자동설계·Revit 연동 공개",
+        "category": "건설AI",
+        "importance": 4,
+        "featured": false,
+        "summary": "에스엘즈는 12월 11일 COMEUP 2026에서 현장 공간 데이터를 바탕으로 구조물 간섭을 피해 배관 경로를 산출하고 Revit 모델·도면·물량 보고서와 연동하는 ‘라우티 AR’을 선보였다. BIM을 실제 공간에 겹쳐 시공 위치를 확인하는 ‘빌드 AR 2.0’도 시연했다. 설계 기간·정합 오차 수치는 기사에 인용된 회사 주장이다.",
+        "insight": "현장 형상 확인에서 배관 대안 설계·모델 반영까지 연결하려는 제품 공개다. 현장별 독립 성능 검증이나 재작업 절감 실적은 별도로 확인해야 한다.",
+        "whyItMatters": "플랜트 MEP는 변경과 간섭이 잦아 설계 경로의 근거, BIM 반영 버전, 수량 산출 결과를 함께 관리해야 자동화 이점을 확보할 수 있다.",
+        "recommendedAction": "대표 배관 구역을 골라 간섭 탐지 누락, 설계 대안 검토 시간, Revit 왕복 변환 오류, 물량 차이를 기존 절차와 비교한다.",
+        "source": "디지틀조선일보",
+        "sourceType": "언론 보도",
+        "published": "2026-12-11",
+        "region": "국내 · 기술 공개·시연",
+        "url": "https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180140.html",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "id": "20261214-ax-meissa-site-data-forum",
+        "title": "메이사, 현장 데이터 활용과 로봇용 BIM 정합 로드맵 발표",
+        "category": "건설AX",
+        "importance": 4,
+        "featured": false,
+        "summary": "메이사는 12월 10일 열린 스마트건설 포럼에서 약 260개 현장의 플랫폼 사용 데이터를 분석한 결과를 공개했다. 드론 촬영본의 시공 검토·공정 관리 활용과 본사 차원의 촬영 주기 기준 효과를 소개하고, 드론·CCTV·근로자 위치·실내 데이터를 같은 좌표와 시간축에 쌓는 방향을 제시했다. 도면을 로봇의 지도로 활용하는 실내 위치 추정·BIM 정합은 향후 실증 예정인 연구라고 밝혔다.",
+        "insight": "AI 모델보다 현장 상태 데이터의 수집 주기와 활용 기준이 AX의 선결 조건이라는 기업 분석이다. 제시된 사용 통계는 메이사 고객 현장에 한정된다.",
+        "whyItMatters": "계획 BIM만으로는 매일 바뀌는 작업 구역을 알기 어렵다. 실제 현장 관측을 같은 위치·시간 기준으로 축적해야 로봇과 AI의 판단을 검증할 수 있다.",
+        "recommendedAction": "현장별 촬영·점검 주기, BIM과 관측 데이터의 위치 정합률, 데이터 사용자를 측정하고 로봇 실증 전 갱신 책임자를 정한다.",
+        "source": "대한경제",
+        "sourceType": "언론 보도",
+        "published": "2026-12-11",
+        "region": "국내 · 산업 포럼·연구 계획",
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110840129570890",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "id": "20261214-smart-daewoo-eon-modular",
+        "title": "대우건설·이온, 전력·냉각 설비 모듈러 시공 표준모델 공동 개발",
+        "category": "스마트건설",
+        "importance": 4,
+        "featured": false,
+        "summary": "대우건설은 12월 10일 전력·냉각 설비 업체 이온과 모듈러 데이터센터 협력 양해각서를 체결했다고 11일 발표했다. 양사는 PC 구조부재와 공장 제작 스키드형 전력·냉각 설비를 조합하는 표준모델을 개발하고, 설계·제작·운송·설치·점검을 표준화할 계획이다. 적용 프로젝트의 시범 검증도 검토 중이다.",
+        "insight": "데이터센터 건립 자체보다 주요 설비의 공장 제작과 현장 조립 방식 전환이 건설 생산의 핵심 변화다. 현재 단계는 협약과 개발 계획이며 공기 단축 실적은 발표되지 않았다.",
+        "whyItMatters": "전력·냉각 설비의 공장 사전 제작은 현장 기초공사와 병행할 수 있지만 운송 규격, 접속부 품질, 현장 인수검사가 통합 설계되어야 한다.",
+        "recommendedAction": "시범 사업에서 모듈 운송 한계, 접속부 검사, 공장·현장 병행 일정, 재작업률을 기존 현장 제작 방식과 비교한다.",
+        "source": "대우건설",
+        "sourceType": "공식 발표",
+        "published": "2026-12-11",
+        "region": "국내 · 모듈러 사업 협약",
+        "url": "https://www.daewooenc.com/news/news-view?idx=15808",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "id": "20261214-global-physical-turing-canine-testing",
+        "title": "Physical Turing, 건설현장 투입 전 4족 로봇 자율 순찰 시험 시작",
+        "category": "Smart Construction",
+        "importance": 3,
+        "featured": false,
+        "summary": "로봇 전문매체 Robotics & Automation News는 12월 10일 Physical Turing이 미국 브루클린 Industry City에서 4족 로봇 시험 프로그램을 시작했다고 보도했다. 업체 계획에 따르면 로봇은 사람의 동행 없이 실내외와 계단을 포함한 45분 경로를 주 21회 이동하며 3D 지도·점검 보고서 생성 기능을 시험한다. 실제 건설현장 상용 투입 전 단계다.",
+        "insight": "변화하는 공간에서 주행·도킹·현장 매핑을 반복 검증하는 접근이다. 시험 계획과 건설현장 운영 성과를 혼동해서는 안 된다.",
+        "whyItMatters": "현장 순찰로봇의 가치는 자율 주행뿐 아니라 같은 구역을 반복 촬영해 위치가 맞는 점검 기록을 남기는 데 있다.",
+        "recommendedAction": "실제 공사 현장 실증 시 경로 완료율, 계단·장애물 실패 유형, 3D 지도 오차, 점검 보고서의 검토·수정 시간을 확인한다.",
+        "source": "Robotics & Automation News",
+        "sourceType": "언론 보도",
+        "published": "2026-12-10",
+        "region": "미국 · 건설현장 투입 전 시험",
+        "url": "https://roboticsandautomationnews.com/2026/12/10/physical-turing-puts-robot-dogs-through-intensive-training-ahead-of-construction-site-operations/108066/",
+        "linkStatus": "verified",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "emptyCategories": {},
+    "implications": [
+      {
+        "title": "디지털 기준은 설계 데이터와 버전으로 연결",
+        "body": "자동 검토의 출발점은 기준 조항, 적용 조건, BIM 요소와 설계도면 버전을 같은 검토 기록에 묶는 것이다."
+      },
+      {
+        "title": "현장 AI는 현재 상태를 알아야 한다",
+        "body": "드론·CCTV·점검·BIM 데이터를 같은 좌표와 시점으로 관리해야 배관 설계와 로봇 순찰의 결과를 현장에서 확인할 수 있다."
+      },
+      {
+        "title": "개발·시험·상용 운영을 구분",
+        "body": "모듈러 협약, AI 시연, 로봇 시험의 기대 효과는 반복 프로젝트의 공기·품질·안전 측정으로 검증한다."
+      }
+    ],
+    "closing": "<span>이번 주의 판단:</span> 건설 AI의 다음 과제는 기준과 도면, 매일 바뀌는 현장 상태를 검증 가능한 하나의 업무 흐름으로 연결하는 것이다."
+  },
+  {
     "date": "2026-12-07",
     "displayDate": "2026년 12월 7일 · 월요일 · 주간 브리핑",
     "headline": "<strong>현장 로봇은 순찰·토공으로, 건설 데이터는 운영 단계로 확장되고 있다</strong>",
